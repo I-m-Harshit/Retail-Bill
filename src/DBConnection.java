@@ -10,7 +10,7 @@ public class DBConnection {
 
     private static final String USER = "root";
 
-    private static final String PASSWORD = "H@rshit_2027";
+    private static final String PASSWORD = "root123";
 
     public static Connection getConnection()
             throws SQLException {
